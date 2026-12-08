@@ -1,0 +1,15 @@
+{
+    "name": "bearconnect",
+    "description": "The Bearconnect plugin: LinkedIn outreach in your AI app.",
+    "owner": {
+        "name": "Bearconnect",
+        "url": "https://bearconnect.io"
+    },
+    "plugins": [
+        {
+            "name": "bearconnect",
+            "source": "./",
+            "description": "Manage LinkedIn leads, campaigns, inbox and posts in Bearconnect."
+        }
+    ]
+}

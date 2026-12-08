@@ -1,0 +1,4 @@
+description = "Write this week's Bearconnect outreach report"
+prompt = """
+Activate the bearconnect-weekly-report skill and follow it. {{args}}
+"""

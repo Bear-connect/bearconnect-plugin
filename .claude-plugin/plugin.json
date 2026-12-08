@@ -1,0 +1,30 @@
+{
+    "name": "bearconnect",
+    "displayName": "Bearconnect",
+    "version": "1.0.0",
+    "description": "Manage LinkedIn leads, campaigns, inbox and posts in Bearconnect.",
+    "author": {
+        "name": "Bearconnect",
+        "url": "https://bearconnect.io"
+    },
+    "homepage": "https://docs.bearconnect.io",
+    "documentationUrl": "https://docs.bearconnect.io",
+    "privacyPolicyUrl": "https://bearconnect.io/privacy-policy",
+    "termsOfServiceUrl": "https://bearconnect.io/terms-of-use",
+    "keywords": ["linkedin", "outreach", "sales", "leads", "campaigns", "inbox"],
+    "mcpServers": {
+        "bearconnect": {
+            "type": "http",
+            "url": "https://mcp.bearconnect.io/mcp"
+        }
+    },
+    "license": "Apache-2.0",
+    "repository": "https://github.com/Bear-connect/bearconnect-plugin",
+    "supportUrl": "https://docs.bearconnect.io/docs/support",
+    "icon": "./assets/icon.png",
+    "agents": [
+        "./claude/agents/bearconnect-analyst.md",
+        "./claude/agents/bearconnect-inbox-assistant.md",
+        "./claude/agents/bearconnect-sequence-designer.md"
+    ]
+}

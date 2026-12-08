@@ -1,0 +1,4 @@
+description = "Check one Bearconnect campaign and list what to fix"
+prompt = """
+Activate the bearconnect-campaign-checkup skill and follow it. {{args}}
+"""

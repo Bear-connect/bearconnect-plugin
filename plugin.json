@@ -1,0 +1,43 @@
+{
+    "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+    "name": "bearconnect",
+    "version": "1.0.0",
+    "description": "Manage LinkedIn leads, campaigns, inbox and posts in Bearconnect.",
+    "author": {
+        "name": "Bearconnect",
+        "url": "https://bearconnect.io"
+    },
+    "homepage": "https://docs.bearconnect.io",
+    "keywords": ["linkedin", "outreach", "sales", "leads", "campaigns", "inbox"],
+    "license": "Apache-2.0",
+    "repository": "https://github.com/Bear-connect/bearconnect-plugin",
+    "extensions": {
+        "com.openai": {
+            "interface": {
+                "displayName": "Bearconnect",
+                "shortDescription": "LinkedIn outreach, handled",
+                "longDescription": "Run your LinkedIn outreach from chat. Find and review leads, build and launch campaigns with custom sequences, see acceptance and reply rates by campaign, step and account, triage replies, set up reply rules that answer leads for you, and draft or schedule posts. You sign in with your Bearconnect account and choose one workspace and whether the app may only read or may also act. Every action that changes something asks you first.",
+                "developerName": "Bearconnect",
+                "capabilities": [
+                    "Find and review leads",
+                    "Build campaigns and custom sequences",
+                    "Track acceptance and reply rates",
+                    "Triage LinkedIn replies",
+                    "Answer replies with reply rules",
+                    "Draft and schedule posts"
+                ],
+                "defaultPrompt": [
+                    "How did my LinkedIn outreach do this week?",
+                    "Which campaign has the best reply rate, and why?",
+                    "Help me build a sequence for people I'm not connected to."
+                ],
+                "websiteURL": "https://bearconnect.io",
+                "privacyPolicyURL": "https://bearconnect.io/privacy-policy",
+                "termsOfServiceURL": "https://bearconnect.io/terms-of-use",
+                "brandColor": "#6968F4",
+                "logo": "./assets/icon.png",
+                "composerIcon": "./assets/icon.png"
+            }
+        }
+    }
+}
