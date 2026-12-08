@@ -32,14 +32,13 @@ How Bearconnect handles this data: [privacy policy](https://bearconnect.io/priva
 
 ## Install
 
-| App                | How                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------- |
-| Claude Code        | `claude plugin marketplace add Bear-connect/bearconnect-plugin`, then `claude plugin install bearconnect@bearconnect` |
-| Codex              | `codex plugin marketplace add Bear-connect/bearconnect-plugin`, then `codex plugin add bearconnect@bearconnect`       |
-| Gemini CLI         | `gemini extensions install https://github.com/Bear-connect/bearconnect-plugin`, then `/mcp auth bearconnect`          |
-| VS Code            | Run **Chat: Install Plugin from Source** and enter `Bear-connect/bearconnect-plugin`                                  |
-| Cursor             | Install Bearconnect from the marketplace, or add the server address in your MCP settings                              |
-| Claude and ChatGPT | Add Bearconnect from the app's connector or plugin directory                                                          |
+| App                        | How                                                                                                                                     |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Claude Code                | `claude plugin marketplace add Bear-connect/bearconnect-plugin`, then `claude plugin install bearconnect@bearconnect`                   |
+| Codex                      | `codex plugin marketplace add Bear-connect/bearconnect-plugin`, then `codex plugin add bearconnect@bearconnect`                         |
+| Gemini CLI                 | `gemini extensions install https://github.com/Bear-connect/bearconnect-plugin`, then `/mcp auth bearconnect` in `gemini`                |
+| VS Code                    | Turn on `chat.plugins.enabled`, run **Chat: Install Plugin from Source** and enter `https://github.com/Bear-connect/bearconnect-plugin` |
+| Claude, ChatGPT and Cursor | Add the server address `https://mcp.bearconnect.io/mcp`, as [the setup guide](https://docs.bearconnect.io/docs/mcp-connect) shows       |
 
 Then ask, for example: "How did my LinkedIn outreach do this week?"
 

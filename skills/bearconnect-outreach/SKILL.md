@@ -88,8 +88,8 @@ This rule applies to every answer, in every skill.
 `search` finds leads, campaigns, posts and conversations by name or text; open a result with
 `fetch`. For filtered lists the list tools answer directly and are better: `find_leads` also finds
 one lead by exact email or LinkedIn profile URL, or leads missing a headline or company;
-`list_conversations` filters by campaign; `list_posts` searches post text and counts results for a
-period; `get_workspace` finds a member by name or email.
+`list_conversations` filters by campaign; `list_posts` searches post text and counts results, with
+the best post, for a period; `get_workspace` finds a member by name or email.
 
 ## Lists, pages and freshness
 

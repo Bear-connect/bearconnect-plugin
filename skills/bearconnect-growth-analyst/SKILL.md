@@ -34,7 +34,7 @@ Choose the view that answers the question:
 
 Use `list_campaigns` for lead counts and status, `get_campaign` for the sequence and its messages,
 `find_leads` to look at the people behind a number (for example everyone who replied), and
-`list_posts` for posts.
+`list_posts` for posts: its totals for a period include the best post.
 
 ## Reading the results
 
