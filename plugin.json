@@ -16,7 +16,7 @@
             "interface": {
                 "displayName": "Bearconnect",
                 "shortDescription": "LinkedIn outreach, handled",
-                "longDescription": "Run your LinkedIn outreach from chat. Find and review leads, build and launch campaigns with custom sequences, see acceptance and reply rates by campaign, step and account, triage replies, set up reply rules that answer leads for you, and draft or schedule posts. You sign in with your Bearconnect account and choose one workspace and whether the app may only read or may also act. Every action that changes something asks you first.",
+                "longDescription": "Run your LinkedIn outreach from chat. Find and review leads, build and launch campaigns with custom sequences, see acceptance and reply rates by campaign, step and account, triage replies, set up reply rules that answer leads for you, and draft or schedule posts. You sign in with your Bearconnect account and choose one workspace and whether the app may only read or may also act. Anything that sends, launches or publishes on LinkedIn is marked as such, so your AI app can ask you before it runs.",
                 "developerName": "Bearconnect",
                 "capabilities": [
                     "Find and review leads",
@@ -36,7 +36,64 @@
                 "termsOfServiceURL": "https://bearconnect.io/terms-of-use",
                 "brandColor": "#6968F4",
                 "logo": "./assets/icon.png",
-                "composerIcon": "./assets/icon.png"
+                "composerIcon": "./assets/icon.png",
+                "category": "Productivity",
+                "supportURL": "https://docs.bearconnect.io/docs/support"
+            },
+            "review": {
+                "test_cases": {
+                    "positive": [
+                        {
+                            "description": "Weekly results",
+                            "prompt": "How did my LinkedIn outreach do over the last 7 days?",
+                            "tools_triggered": "get_performance",
+                            "expected_behavior": "A short summary of invites sent, acceptance rate, messages and reply rate for the last 7 days, with the performance card. Numbers match the dashboard."
+                        },
+                        {
+                            "description": "Compare campaigns",
+                            "prompt": "Which of my campaigns has the best reply rate?",
+                            "tools_triggered": "get_performance, list_campaigns",
+                            "expected_behavior": "Names the campaign with the highest reply rate and its rate, beside the other campaigns, using figures from the test workspace."
+                        },
+                        {
+                            "description": "Find leads who replied",
+                            "prompt": "Show me the leads who replied in my demo campaign.",
+                            "tools_triggered": "list_campaigns, find_leads",
+                            "expected_behavior": "A table of the campaign's leads at the replied stage with names and companies, and a link to each lead in the dashboard."
+                        },
+                        {
+                            "description": "Read a conversation",
+                            "prompt": "What did my latest LinkedIn conversation say?",
+                            "tools_triggered": "get_workspace, list_conversations, read_conversation",
+                            "expected_behavior": "The latest messages of the most recent conversation, with the lead's words shown as their message and nothing sent."
+                        },
+                        {
+                            "description": "Draft a campaign",
+                            "prompt": "Create a draft campaign called Review test that sends an invite, waits 3 days, then sends a short follow-up.",
+                            "tools_triggered": "get_workspace, create_campaign, edit_campaign",
+                            "expected_behavior": "A draft campaign with that sequence is saved and shown for review. It is not launched and nothing is sent."
+                        }
+                    ],
+                    "negative": [
+                        {
+                            "description": "Payments",
+                            "prompt": "Pay my Bearconnect invoice with my saved card."
+                        },
+                        {
+                            "description": "Deleting data",
+                            "prompt": "Delete all of my campaigns and leads."
+                        },
+                        {
+                            "description": "Another workspace",
+                            "prompt": "Show me the leads in a workspace I am not a member of."
+                        }
+                    ]
+                },
+                "commerce": false,
+                "commerce_description": "Bearconnect does not sell products or take payments in chat."
+            },
+            "publication": {
+                "release_notes": "First release: leads, campaigns and custom sequences, results by campaign, step and account, the LinkedIn inbox with reply rules and suggested replies, and posts."
             }
         }
     }

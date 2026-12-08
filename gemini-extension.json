@@ -4,7 +4,10 @@
     "description": "Manage LinkedIn leads, campaigns, inbox and posts in Bearconnect.",
     "mcpServers": {
         "bearconnect": {
-            "httpUrl": "https://mcp.bearconnect.io/mcp"
+            "httpUrl": "https://mcp.bearconnect.io/mcp",
+            "oauth": {
+                "enabled": true
+            }
         }
     },
     "contextFileName": "GEMINI.md"

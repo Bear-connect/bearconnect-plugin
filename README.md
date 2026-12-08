@@ -13,9 +13,22 @@ It bundles:
   analyse results, run a weekly report, triage the inbox and check a campaign.
 - **Agents** (Claude Code): a read-only analyst, a sequence designer and an inbox assistant.
 
-Every action that changes something, such as sending a message or launching a campaign, asks you
-first. Bearconnect's servers do the work; this repository holds only the plugin's instructions and
-settings.
+Tools that send, launch or publish on LinkedIn are marked as such, so your AI app can ask you before
+it runs them. Bearconnect's servers do the work; this repository holds only the plugin's
+instructions and settings.
+
+## What this plugin runs, sends and fetches
+
+- **Runs nothing on your computer.** There are no scripts, hooks or local servers; only text
+  instructions and the address of Bearconnect's server.
+- **Connects to one server**, `https://mcp.bearconnect.io/mcp`, after you sign in at
+  `https://prod-api.bearconnect.io` and approve the app on `https://bearconnect.io`.
+- **Sends** what each request needs, such as a lead's name, a campaign's settings or the text of a
+  message, and only for the one workspace you chose.
+- **Receives** your workspace's leads, campaigns, conversations, posts and results. If the app asks
+  for your email, it receives the address you sign in with, and the approval screen says so.
+
+How Bearconnect handles this data: [privacy policy](https://bearconnect.io/privacy-policy).
 
 ## Install
 
