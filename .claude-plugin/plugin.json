@@ -7,8 +7,8 @@
         "name": "Bearconnect",
         "url": "https://bearconnect.io"
     },
-    "homepage": "https://docs.bearconnect.io",
-    "documentationUrl": "https://docs.bearconnect.io",
+    "homepage": "https://developers.bearconnect.io",
+    "documentationUrl": "https://developers.bearconnect.io",
     "privacyPolicyUrl": "https://bearconnect.io/privacy-policy",
     "termsOfServiceUrl": "https://bearconnect.io/terms-of-use",
     "keywords": ["linkedin", "outreach", "sales", "leads", "campaigns", "inbox"],
@@ -20,7 +20,7 @@
     },
     "license": "Apache-2.0",
     "repository": "https://github.com/Bear-connect/bearconnect-plugin",
-    "supportUrl": "https://docs.bearconnect.io/docs/support",
+    "supportUrl": "https://developers.bearconnect.io/docs/support",
     "icon": "./assets/icon.png",
     "agents": [
         "./claude/agents/bearconnect-analyst.md",

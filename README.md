@@ -38,7 +38,7 @@ How Bearconnect handles this data: [privacy policy](https://bearconnect.io/priva
 | Codex                      | `codex plugin marketplace add Bear-connect/bearconnect-plugin`, then `codex plugin add bearconnect@bearconnect`                         |
 | Gemini CLI                 | `gemini extensions install https://github.com/Bear-connect/bearconnect-plugin`, then `/mcp auth bearconnect` in `gemini`                |
 | VS Code                    | Turn on `chat.plugins.enabled`, run **Chat: Install Plugin from Source** and enter `https://github.com/Bear-connect/bearconnect-plugin` |
-| Claude, ChatGPT and Cursor | Add the server address `https://mcp.bearconnect.io/mcp`, as [the setup guide](https://docs.bearconnect.io/docs/mcp-connect) shows       |
+| Claude, ChatGPT and Cursor | Add the server address `https://mcp.bearconnect.io/mcp`, as [the setup guide](https://developers.bearconnect.io/docs/mcp-connect) shows       |
 
 Then ask, for example: "How did my LinkedIn outreach do this week?"
 
@@ -46,8 +46,8 @@ Then ask, for example: "How did my LinkedIn outreach do this week?"
 
 Your Bearconnect organization needs an active subscription, and its owner must allow connected apps
 in **Settings → Connected Apps**. Full setup steps, tools and troubleshooting:
-[docs.bearconnect.io](https://docs.bearconnect.io/docs/mcp-overview).
+[developers.bearconnect.io](https://developers.bearconnect.io/docs/mcp-overview).
 
 ## Support
 
-[docs.bearconnect.io/docs/support](https://docs.bearconnect.io/docs/support)
+[developers.bearconnect.io/docs/support](https://developers.bearconnect.io/docs/support)

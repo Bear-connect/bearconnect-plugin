@@ -7,7 +7,7 @@
         "name": "Bearconnect",
         "url": "https://bearconnect.io"
     },
-    "homepage": "https://docs.bearconnect.io",
+    "homepage": "https://developers.bearconnect.io",
     "keywords": ["linkedin", "outreach", "sales", "leads", "campaigns", "inbox"],
     "license": "Apache-2.0",
     "repository": "https://github.com/Bear-connect/bearconnect-plugin",
@@ -38,7 +38,7 @@
                 "logo": "./assets/icon.png",
                 "composerIcon": "./assets/icon.png",
                 "category": "Productivity",
-                "supportURL": "https://docs.bearconnect.io/docs/support"
+                "supportURL": "https://developers.bearconnect.io/docs/support"
             },
             "review": {
                 "test_cases": {
