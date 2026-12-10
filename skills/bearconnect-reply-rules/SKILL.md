@@ -1,6 +1,6 @@
 ---
 name: bearconnect-reply-rules
-description:
+description: >
     Sets up, tests and tunes a Bearconnect campaign's reply rules, which answer leads' replies by
     themselves or suggest an answer for approval, and works through suggested replies waiting in the
     inbox. Use when the person wants replies handled automatically, wants to change how a campaign

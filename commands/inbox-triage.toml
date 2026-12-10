@@ -1,4 +1,0 @@
-description = "Triage unread Bearconnect LinkedIn conversations"
-prompt = """
-Activate the bearconnect-inbox-triage skill and follow it. {{args}}
-"""

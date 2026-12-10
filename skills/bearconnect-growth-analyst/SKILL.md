@@ -1,6 +1,6 @@
 ---
 name: bearconnect-growth-analyst
-description:
+description: >
     Compares, tracks and improves Bearconnect results across campaigns, sequence steps, LinkedIn
     accounts, messages and posts, and turns the numbers into a few concrete next steps. Use when the
     person asks how outreach is going, which campaign, message or account works best, why results

@@ -1,6 +1,6 @@
 ---
 name: bearconnect-scheduled-runs
-description:
+description: >
     Runs Bearconnect work on a schedule or with nobody watching, such as a daily inbox triage, a
     weekly results report or a recurring lead import, while keeping every safeguard. Use when a task
     runs unattended or repeats.

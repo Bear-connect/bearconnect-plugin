@@ -1,6 +1,6 @@
 ---
 name: bearconnect-inbox-triage
-description:
+description: >
     Goes through unread Bearconnect LinkedIn conversations, sorts them by what each lead wants, and
     proposes or sends answers with the person's approval. Use when the person asks to triage, clear
     or catch up on the inbox or replies.

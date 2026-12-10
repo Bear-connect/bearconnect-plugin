@@ -1,6 +1,6 @@
 ---
 name: bearconnect-campaign-checkup
-description:
+description: >
     Checks one Bearconnect campaign end to end, including its sequence, messages, limits, working
     hours, reply rules, account and results, and lists what to fix. Use when the person asks to
     review, audit or check a campaign, or asks why a campaign is not performing.

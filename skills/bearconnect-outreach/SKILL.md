@@ -1,6 +1,6 @@
 ---
 name: bearconnect-outreach
-description:
+description: >
     Works with a Bearconnect workspace's LinkedIn leads, campaigns, inbox, posts and results through
     the Bearconnect tools. Use when the person asks about their outreach, prospects, campaigns,
     LinkedIn conversations or posts, or wants any of them changed. Building sequences, reply rules,

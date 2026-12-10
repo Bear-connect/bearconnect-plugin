@@ -1,6 +1,6 @@
 ---
 name: bearconnect-sequence-builder
-description:
+description: >
     Designs, checks and builds a Bearconnect campaign sequence step by step, from a template or from
     scratch. Use when the person wants to create or change a campaign's steps, choose between the
     templates, decide which step goes next or what it does, add a branch, write the messages, or

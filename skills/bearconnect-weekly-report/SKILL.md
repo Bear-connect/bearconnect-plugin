@@ -1,6 +1,6 @@
 ---
 name: bearconnect-weekly-report
-description:
+description: >
     Writes a short weekly Bearconnect outreach report for the last seven days compared with the
     seven days before. Use when the person asks for a weekly report, a recap of the week, or how
     outreach went this week.
